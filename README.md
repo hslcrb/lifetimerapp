@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 라이프타이머 (Lifetimer)
 
-## Getting Started
+라이프타이머는 사용자의 인생을 주 단위 그리드로 시각화하여 시간의 가치를 되새기게 돕는 미니멀리스트 웹 애플리케이션입니다. 독일의 전설적인 디자이너 디터 람스(Dieter Rams)의 "좋은 디자인은 최소한의 디자인이다(Good design is as little design as possible)"라는 철학에서 영감을 받아 제작되었습니다.
 
-First, run the development server:
+## 🌟 주요 특징
+
+- **2단계의 간결한 흐름**: 생년월일 입력과 시각화 대시보드로 이어지는 직관적인 인터페이스를 제공합니다.
+- **주 단위 인생 시각화**: 80년 인생을 기준으로 약 4,160개의 주(Week)를 그리드로 보여주며, 지나온 시간과 남은 시간을 한눈에 비교할 수 있습니다.
+- **통찰력 있는 통계**: 현재까지 살아온 주 수, 남은 예상 주 수, 지구에서의 총 일수 등 성찰에 도움을 주는 흥미로운 수치를 제공합니다.
+- **디터 람스 미적 감각**: 불필요한 장식을 배제한 중립적인 색상, 세심한 여백, 명확한 타이포그래피를 통해 사용자가 '시간'에만 온전히 집중하게 합니다.
+- **모바일 반응형**: 스마트폰, 태블릿, 데스크톱 등 모든 환경에서 최적의 경험을 제공합니다.
+- **로컬 저장소 활용**: 브라우저의 `localStorage`를 사용하여 입력한 생년월일을 안전하게 유지합니다.
+
+## 🛠 기술 스택
+
+- **Framework**: Next.js 15 (App Router)
+- **Language**: TypeScript
+- **Styling**: Vanilla CSS (CSS Modules)
+- **Icon/Font**: Inter (Google Fonts)
+
+## 🚀 시작하기
+
+### 설치
+
+```bash
+npm install
+```
+
+### 로컬 개발 서버 실행
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+브라우저에서 [http://localhost:3000](http://localhost:3000)을 열어 확인하세요.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📐 디자인 원칙
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+이 앱은 모든 텍스트에 **문장 케이스(Sentence case)** 를 적용하여 시각적 일관성을 유지하며, 사용자가 멈춰 서서 삶을 되돌아보고 성찰할 수 있는 평온한 디지털 도구를 지향합니다.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Time is the most precious resource we possess. Use it wisely.*
